@@ -5,7 +5,7 @@ An end-to-end Natural Language Processing (NLP) and Machine Learning web applica
 
 ## 🔗 Live Demo & Repository
 * **Live Streamlit App:** `https://sms-spam-detector-cyhrwbpd6yndmkeabmkq4f.streamlit.app/`
-* **GitHub Repository:** ``
+* **GitHub Repository:** `https://github.com/Afizzypy/sms-spam-detector`
 
 ## 📌 Problem Statement
 Spam and phishing SMS messages pose significant security and privacy risks. This project applies NLP techniques and supervised machine learning to automatically detect and filter spam messages from legitimate ones based on text patterns.
