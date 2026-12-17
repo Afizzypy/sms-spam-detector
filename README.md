@@ -4,8 +4,8 @@
 An end-to-end Natural Language Processing (NLP) and Machine Learning web application that classifies SMS text messages as either **Ham (Legitimate)** or **Spam** in real time.
 
 ## 🔗 Live Demo & Repository
-* **Live Streamlit App:** `[Paste your Streamlit Community Cloud URL here]`
-* **GitHub Repository:** `[Paste your GitHub Repository URL here]`
+* **Live Streamlit App:** `https://sms-spam-detector-cyhrwbpd6yndmkeabmkq4f.streamlit.app/`
+* **GitHub Repository:** ``
 
 ## 📌 Problem Statement
 Spam and phishing SMS messages pose significant security and privacy risks. This project applies NLP techniques and supervised machine learning to automatically detect and filter spam messages from legitimate ones based on text patterns.
